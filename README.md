@@ -1,6 +1,6 @@
 # Portfolio – Abdul Koyoum EHYSSE
 
-Élève ingénieur en Génie des Systèmes Industriels à l'INSA Centre Val de Loire : robotique, mécatronique et méthodes industrielles.
+Élève ingénieur en Génie des Systèmes Industriels à l'INSA Centre Val de Loire : robotique, mécatronique et systèmes industriels.
 
 **Site en ligne : https://abdulkoyoum.github.io/Portfolio_Cv_AK/**
 

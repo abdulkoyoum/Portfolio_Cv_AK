@@ -108,7 +108,7 @@ const EN = {
   "edu.eeia.title": "Artificial Intelligence Summer School",
   "edu.eeia.org": "Robotics, deep learning, embedded electronics",
   "edu.bac.date": "July 2021",
-  "edu.bac.title": "Scientific baccalaureate (series C), with honours",
+  "edu.bac.title": "Scientific baccalaureate (series C), fairly good mention",
 
   "skills.title": "Skills",
   "skills.cad": "Design",
